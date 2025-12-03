@@ -1,0 +1,58 @@
+.temperature-chart {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 1rem;
+  align-items: center;
+
+  &-container {
+    padding: 10px;
+    border: 1px solid gray;
+  }
+  &-title {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+  }
+  &-number {
+    font-size: 35px;
+    margin: auto;
+  }
+
+  &-text {
+    font-size: 15px;
+    margin: auto;
+  }
+
+  .current {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+
+    .label {
+      font-size: 0.9rem;
+      color: rgba(0,0,0,0.6);
+    }
+
+    .value {
+      font-size: 2.4rem;
+      font-weight: 700;
+      line-height: 1;
+    }
+
+    .muted {
+      color: rgba(0,0,0,0.35);
+    }
+  }
+
+  .chart-wrapper {
+    height: 140px; // ajustar según tu layout
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .temperature-chart {
+    grid-template-columns: 1fr;
+    .chart-wrapper { height: 180px; }
+  }
+}

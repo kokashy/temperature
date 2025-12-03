@@ -1,0 +1,21 @@
+<div class="temperature-chart-container">
+      <div class="temperature-chart-title">
+        <div class="temperature-chart-text">
+          Current Temperature:
+        </div>
+        <div class="temperature-chart-number">
+          {{currentTemperature()}} Cº
+        </div>
+      </div>
+      <div class="relative h-80 w-full bg-gray-50 rounded-lg p-2 border border-gray-100">
+        <!-- Referencia local #myChart para acceder desde el TS -->
+        <canvas #myChart></canvas>
+        
+        <!-- Indicador de carga simple -->
+        @if (isLoading()) {
+          <div class="absolute inset-0 flex items-center justify-center bg-gray-50 bg-opacity-80">
+            <span class="text-blue-600 font-medium animate-pulse">Cargando librería...</span>
+          </div>
+        }
+      </div>
+    </div>

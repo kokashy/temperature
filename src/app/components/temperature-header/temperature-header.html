@@ -1,0 +1,11 @@
+<div class="temperature-header" [ngClass]="getGlobalStatClass()" >
+    <div [ngClass]="getStatClass('min')" class="temperature-header-pill">
+        Min: {{ stats().min }}
+    </div>
+    <div [ngClass]="getStatClass('max')" class="temperature-header-pill">
+        Max: {{ stats().max }}
+    </div>
+    <div [ngClass]="getStatClass('avg')" class="temperature-header-pill">
+        Avg: {{ stats().avg.toFixed(2) }}
+    </div>
+</div>
